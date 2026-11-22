@@ -26,6 +26,45 @@
     />
     <meta name="author" content="Waqar Sayyed" />
 
+    <!-- Google Search Console's ownership check for this address (2026-11-22).
+         Removing it un-verifies the property. -->
+    <meta name="google-site-verification" content="CMfUGkYtUqwTWsxagdOaHe7s-64lbuw5dEdTnpJSoto" />
+
+    <!-- Structured data for search engines (2026-11-22): this page, the GitHub
+         and LinkedIn profiles and Forma belong to one person, so a search for
+         the name can show them together. Keep it in step with portfolio.js. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfilePage",
+            "url": "https://waqarsyd.github.io/portfolio/",
+            "mainEntity": { "@id": "https://waqarsyd.github.io/portfolio/#person" }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://waqarsyd.github.io/portfolio/#person",
+            "name": "Waqar Sayyed",
+            "url": "https://waqarsyd.github.io/portfolio/",
+            "jobTitle": "Software Engineer",
+            "address": { "@type": "PostalAddress", "addressLocality": "Mumbai", "addressCountry": "IN" },
+            "sameAs": ["https://github.com/waqarsyd", "https://www.linkedin.com/in/waqarsayyed/"]
+          },
+          {
+            "@type": "SoftwareSourceCode",
+            "name": "Forma",
+            "description": "An open-source AI tool that turns a report screenshot, a PDF or an existing .repx into a DevExpress report layout.",
+            "url": "https://openforma.web.app/",
+            "codeRepository": "https://github.com/waqarsyd/forma",
+            "programmingLanguage": "TypeScript",
+            "license": "https://www.apache.org/licenses/LICENSE-2.0",
+            "author": { "@id": "https://waqarsyd.github.io/portfolio/#person" }
+          }
+        ]
+      }
+    </script>
+
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Waqar Sayyed — Full-Stack Developer" />
     <meta
@@ -91,6 +130,7 @@
         <ul>
           <li>Back-end focused full-stack developer, building enterprise systems that businesses depend on daily.</li>
           <li>C#, .NET Core, ASP.NET Core, SQL Server, DevExpress and Azure Cloud Services.</li>
+          <li>Building <a href="https://openforma.web.app/">Forma</a>, an open-source AI tool that turns a report screenshot, a PDF or an existing .repx into a DevExpress report layout (<a href="https://github.com/waqarsyd/forma">source on GitHub</a>).</li>
           <li>Email: <a href="mailto:waqarsayyed.official@gmail.com">waqarsayyed.official@gmail.com</a></li>
           <li><a href="https://github.com/waqarsyd">GitHub</a> · <a href="https://www.linkedin.com/in/waqarsayyed/">LinkedIn</a></li>
         </ul>

@@ -174,8 +174,9 @@ var portfolio = {
     display: true,
     title: 'Projects',
     subtitle: 'Shipped end to end — design, build and release',
-    // repo, demo, tags and status are empty by decision; each renders only when
-    // filled in. `featured` is currently read by nothing.
+    // tags and status are empty by decision. repo and demo are filled in for
+    // Forma only. Each of the four renders only when filled in.
+    // `featured` is currently read by nothing.
     items: [
       {
         name: 'Forma',
@@ -195,8 +196,8 @@ var portfolio = {
           { file: 'report.repx', note: 'the file the designer opens' },
         ],
         tags: [],
-        repo: '',
-        demo: '',
+        repo: 'https://github.com/waqarsyd/forma',
+        demo: 'https://openforma.web.app',
       },
       {
         name: 'Purchase Management System',
